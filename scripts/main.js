@@ -85,6 +85,16 @@
 })();
 
 /**
+ * Keep the footer copyright year current
+ */
+(function() {
+  document.addEventListener('DOMContentLoaded', function() {
+    const year = document.getElementById('copyright-year');
+    if (year) year.textContent = new Date().getFullYear();
+  });
+})();
+
+/**
  * Smooth scroll for anchor links
  */
 (function() {
